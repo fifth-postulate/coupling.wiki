@@ -9,7 +9,7 @@ This wiki page summarizes the discussion we had while going through the various 
 #### What is Coupling?
 
 1. A common design flaw
-2. A connection between two or more components
+2. **A connection between two or more components**
 3. A design pattern
 4. A dependency in an object model
 
