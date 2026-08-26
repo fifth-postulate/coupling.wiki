@@ -32,3 +32,55 @@ See the corresponding [discussion](https://github.com/fifth-postulate/coupling/d
 4. All of the answers are correct
 
 See the corresponding [discussion](https://github.com/fifth-postulate/coupling/discussions/8).
+
+### Chapter 2
+
+#### Assuming that you are not a watch repairer and your watch has stopped working, to what Cynefin domain does repairing your watch belong?
+
+1. Clear
+2. Complicated
+3. Complex
+4. Chaotic
+
+See the corresponding [discussion](https://github.com/fifth-postulate/coupling/discussions/9).
+
+#### Which Cynefin domain reflects a game of chess?
+
+1. Clear
+2. Complicated
+3. Complex
+4. Chaotic
+
+See the corresponding [discussion](https://github.com/fifth-postulate/coupling/discussions/10).
+
+#### Which Cinefyn domain reflects a game of chess, but one in which you are allowed to cheat and use a computer?
+
+1. Clear
+2. Complicated
+3. Complex
+4. Chaotic
+
+See the corresponding [discussion](https://github.com/fifth-postulate/coupling/discussions/11).
+
+#### Which of the following Cynefin domains describes situations with no relationships between causes and their effects?
+
+1. Clear
+2. Complicated
+3. Complex
+4. Chaotic
+
+See the corresponding [discussion](https://github.com/fifth-postulate/coupling/discussions/12).
+
+#### What type of Cynefin domain is described here?
+
+> Assume you need to modify the behavior of a legacy system. The engineers who built it are no longer with the company, there are no tests, and the only way to learn the outcome of making the change is to deploy it to a test/staging environment and see how it behaves. What type of Cynefin domain is this?
+
+1. Clear
+2. Complicated
+3. Complex
+4. Chaotic
+
+See the corresponding [discussion](https://github.com/fifth-postulate/coupling/discussions/12).
+
+
+#### 
