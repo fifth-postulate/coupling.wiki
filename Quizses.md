@@ -8,21 +8,21 @@ This wiki page summarizes the discussion we had while going through the various 
 
 #### What is Coupling?
 
-a. A common design flaw
-b. A connection between two or more components
-c. A design pattern
-d. A dependency in an object model
+1. A common design flaw
+2. A connection between two or more components
+3. A design pattern
+4. A dependency in an object model
 
 #### What is a System?
 
-a. A software solution
-b. A hardware appliance
-c. Any set of components working together to implement a defined purpose
-d. All of the answers are correct
+1. A software solution
+2. A hardware appliance
+3. Any set of components working together to implement a defined purpose
+4. All of the answers are correct
 
 #### How does coupling affect system design?
 
-a. Coupling affects how components are integrated with each other
-b. Coupling affects components' boundaries
-c. Coupling defines whether the components can implement the system's purpose.
-d. All of the answers are correct.
+1. Coupling affects how components are integrated with each other
+2. Coupling affects components' boundaries
+3. Coupling defines whether the components can implement the system's purpose.
+4. All of the answers are correct.
