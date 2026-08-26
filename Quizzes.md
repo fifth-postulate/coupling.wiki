@@ -25,4 +25,4 @@ This wiki page summarizes the discussion we had while going through the various 
 1. Coupling affects how components are integrated with each other
 2. Coupling affects components' boundaries
 3. Coupling defines whether the components can implement the system's purpose.
-4. All of the answers are correct.
+4. All of the answers are correct
