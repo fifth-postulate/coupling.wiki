@@ -19,7 +19,7 @@ See the corresponding [discussion](https://github.com/fifth-postulate/coupling/d
 
 1. A software solution
 2. A hardware appliance
-3. Any set of components working together to implement a defined purpose
+3. **Any set of components working together to implement a defined purpose**
 4. All of the answers are correct
 
 See the corresponding [discussion](https://github.com/fifth-postulate/coupling/discussions/7).
