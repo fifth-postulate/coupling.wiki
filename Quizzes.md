@@ -29,7 +29,7 @@ See the corresponding [discussion](https://github.com/fifth-postulate/coupling/d
 1. Coupling affects how components are integrated with each other
 2. Coupling affects components' boundaries
 3. Coupling defines whether the components can implement the system's purpose.
-4. All of the answers are correct
+4. **All of the answers are correct**
 
 See the corresponding [discussion](https://github.com/fifth-postulate/coupling/discussions/8).
 
