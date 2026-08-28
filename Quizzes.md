@@ -47,7 +47,7 @@ See the corresponding [discussion](https://github.com/fifth-postulate/coupling/d
 #### Which Cynefin domain reflects a game of chess?
 
 1. Clear
-2. Complicated
+2. **Complicated**
 3. Complex
 4. Chaotic
 
