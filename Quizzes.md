@@ -38,7 +38,7 @@ See the corresponding [discussion](https://github.com/fifth-postulate/coupling/d
 #### Assuming that you are not a watch repairer and your watch has stopped working, to what Cynefin domain does repairing your watch belong?
 
 1. Clear
-2. Complicated
+2. **Complicated**
 3. Complex
 4. Chaotic
 
