@@ -55,7 +55,7 @@ See the corresponding [discussion](https://github.com/fifth-postulate/coupling/d
 
 #### Which Cinefyn domain reflects a game of chess, but one in which you are allowed to cheat and use a computer?
 
-1. Clear
+1. **Clear**
 2. Complicated
 3. Complex
 4. Chaotic
@@ -67,7 +67,7 @@ See the corresponding [discussion](https://github.com/fifth-postulate/coupling/d
 1. Clear
 2. Complicated
 3. Complex
-4. Chaotic
+4. **Chaotic**
 
 See the corresponding [discussion](https://github.com/fifth-postulate/coupling/discussions/12).
 
