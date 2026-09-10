@@ -119,3 +119,12 @@ See the corresponding [discussion](https://github.com/fifth-postulate/coupling/d
 4. Both local and global complexity are equally unimportant
 
 See the corresponding [discussion](https://github.com/fifth-postulate/coupling/discussions/17).
+
+#### This chapter emphasizes that not all constraints are desirable in system design. What should be the main focus instead?
+
+1. Encourage complex interactions
+2. Constrain shared knowledge
+3. Enable desired interactions
+4. **Answer 2 and 3 are correct**
+
+See the corresponding [discussion](https://github.com/fifth-postulate/coupling/discussions/18).
