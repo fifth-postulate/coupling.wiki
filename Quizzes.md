@@ -110,3 +110,12 @@ See the corresponding [discussion](https://github.com/fifth-postulate/coupling/d
 4. Global complexity results from the use of global variables, while local complexity relates to to local fields
 
 See the corresponding [discussion](https://github.com/fifth-postulate/coupling/discussions/16).
+
+#### What type of complexity is more important in the context of software design?
+
+1. Local complexity
+2. Global complexity
+3. **Both local and global complexity are equally important**
+4. Both local and global complexity are equally unimportant
+
+See the corresponding [discussion](https://github.com/fifth-postulate/coupling/discussions/17).
