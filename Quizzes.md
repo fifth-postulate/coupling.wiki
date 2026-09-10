@@ -77,7 +77,7 @@ See the corresponding [discussion](https://github.com/fifth-postulate/coupling/d
 
 1. Clear
 2. Complicated
-3. Complex
+3. **Complex**
 4. Chaotic
 
 See the corresponding [discussion](https://github.com/fifth-postulate/coupling/discussions/12).
