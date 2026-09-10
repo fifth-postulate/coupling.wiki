@@ -101,3 +101,12 @@ See the corresponding [discussion](https://github.com/fifth-postulate/coupling/d
 4. **Answers 1 and 3 are correct**
 
 See the corresponding [discussion](https://github.com/fifth-postulate/coupling/discussions/15).
+
+#### What is the difference between local and global complexity?
+
+1. Global complexity describes interactions inside a component, and local complexity is the complexity of interactions between components
+2. **Local complexity describes interactions inside a component, and global complexity is the complexity of interactions between components**
+3. Global and local complexities are synonymous in the context of software design
+4. Global complexity results from the use of global variables, while local complexity relates to to local fields
+
+See the corresponding [discussion](https://github.com/fifth-postulate/coupling/discussions/16).
