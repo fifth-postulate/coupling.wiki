@@ -82,7 +82,6 @@ See the corresponding [discussion](https://github.com/fifth-postulate/coupling/d
 
 See the corresponding [discussion](https://github.com/fifth-postulate/coupling/discussions/12).
 
-
 ### Chapter 3
 
 #### Which of the following properties of a system affect(s) its complexity?
@@ -91,3 +90,10 @@ See the corresponding [discussion](https://github.com/fifth-postulate/coupling/d
 2. Number of system components
 3. Interactions between components
 4. **All of the answers are correct**
+
+#### Which of the following statements is/are true?
+
+1. Complex interactions can lead to unintended results
+2. Linear interactions can lead to unintended results
+3. Complex interactions can lead to intended results but in unintended ways
+4. **Answers 1 and 3 are correct**
