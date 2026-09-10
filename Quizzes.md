@@ -91,9 +91,13 @@ See the corresponding [discussion](https://github.com/fifth-postulate/coupling/d
 3. Interactions between components
 4. **All of the answers are correct**
 
+See the corresponding [discussion](https://github.com/fifth-postulate/coupling/discussions/14).
+
 #### Which of the following statements is/are true?
 
 1. Complex interactions can lead to unintended results
 2. Linear interactions can lead to unintended results
 3. Complex interactions can lead to intended results but in unintended ways
 4. **Answers 1 and 3 are correct**
+
+See the corresponding [discussion](https://github.com/fifth-postulate/coupling/discussions/15).
