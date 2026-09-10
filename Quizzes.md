@@ -83,4 +83,11 @@ See the corresponding [discussion](https://github.com/fifth-postulate/coupling/d
 See the corresponding [discussion](https://github.com/fifth-postulate/coupling/discussions/12).
 
 
-#### 
+### Chapter 3
+
+#### Which of the following properties of a system affect(s) its complexity?
+
+1. Size
+2. Number of system components
+3. Interactions between components
+4. **All of the answers are correct**
